@@ -21,10 +21,20 @@ public class Count_Digit {
         int div=(int) Math.pow(10,count-1);
         while (div != 0)
         {
-            int q=number/div;//1234/1000=1.234 ...234/100=2.34 ...34/10=3.4
-            System.out.println(q);//1 ...2 ...3 ...4
-            number=number%div;//1234%1000=234 ...234%100=34 ...34%10=4
-            div=div/10;//1000/10=100 ...100/10=10 ...10/10=1 ...1/10=0
+            int q=number/div;                       //1234/1000=1.234 ...234/100=2.34 ...34/10=3.4
+            System.out.println(q);                  //1 ...2 ...3 ...4
+            number=number%div;                      //1234%1000=234 ...234%100=34 ...34%10=4
+            div=div/10;                             //1000/10=100 ...100/10=10 ...10/10=1 ...1/10=0
+        }
+    }
+
+    static void resverDigit(int number)
+    {
+        while(number>0)
+        {
+            int dig=number%10; //extract the last digit
+            number=number/10;  //remove the last digit
+            System.out.println("Reserve digit is : "+ dig);
         }
     }
 
@@ -33,6 +43,7 @@ public class Count_Digit {
 //        Scanner sc=new Scanner(System.in);
         int number=1234;
         countDigit(number);
+        resverDigit(123);
 
     }
 }
