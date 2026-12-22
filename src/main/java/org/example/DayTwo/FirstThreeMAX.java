@@ -31,6 +31,7 @@ public class FirstThreeMAX {
 
         }
 
+        //Outputs...
         System.out.println("First Maximum Value " + first);
         System.out.println("Second Maximum Value "+ second);
         System.out.println("Third Maximum Value "+ third);
